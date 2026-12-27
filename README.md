@@ -19,6 +19,11 @@ Sou **Cientista de Dados** e trabalho na **Kuehne+Nagel**. Sou formado em **Enge
 
 <img src="./pipeline.svg" width="100%" alt="Coleta, limpeza, análise e visualização de dados" />
 
+## 🚀 Projetos em destaque
+
+- 🤖 **[Bot de posts para LinkedIn com IA](https://github.com/SavioDaniel/bot-para-publica-es)**: recebe uma ideia pelo Telegram, escreve o rascunho com o Google Gemini e só publica depois da minha aprovação. Feito em Python, com GitHub Actions.
+- ⚡ **[Calculadora de resistência de aterramento](https://github.com/SavioDaniel/Earth-Resistance-Calculator---Electrical-Engineering-Tool)**: calcula a resistência de quatro configurações de aterramento elétrico. Feita em Python, com interface gráfica em Tkinter.
+
 ## 🛠️ Tecnologias
 
 <div align="center">
